@@ -111,7 +111,7 @@
   ## 💼 Experience
 
   ### 🗞️  Dow Jones — *iOS Developer*
-  `12/2023 — Present` · WSJ · Barron's · MarketWatch
+  `12/2024 — Present` · WSJ · Barron's · MarketWatch
 
   - **Content redesign** — rebuilt every content screen in SwiftUI: 5 content types, 40+ unique layouts, shipped to millions
   of subscribers across WSJ and Barron's.
@@ -131,7 +131,7 @@
   ---
 
   ### 🚖 Uklon — *iOS Developer*
-  `06/2021 — 12/2023` · 2.5 years
+  `06/2023 — 12/2024` · 1.6 years
 
   - **Ride-ordering UX** — rebuilt saved addresses, car class selection, and address suggestions; placing a ride now takes
   two taps.
@@ -144,7 +144,7 @@
   ---
 
   ### 🛒 Rozetka — *iOS Developer*
-  `03/2020 — 06/2021` · 1.5 years
+  `03/2021 — 06/2023` · 1.9 years
 
   - **Product filtering** — new filtering system reduced user search time by **16.3%**.
   - **Performance** — code optimisation cut memory consumption by **9.4%**.
@@ -156,7 +156,7 @@
   ## 🎓 Education
 
   **Odesa Polytechnic National University**
-  Master's Degree · Information and Computer Science · 2014 – 2020
+  Master's Degree · Information and Computer Science · 2014 – 2021
 
   ---
 
