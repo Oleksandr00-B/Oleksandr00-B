@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Alex Burin</h1>
+<h1 align="center">Hi 👋, I'm Oleksandr Burin</h1>
 
 <h3 align="center">
 Senior iOS Engineer · 6+ Years of Experience
@@ -10,8 +10,8 @@ Swift · SwiftUI · Swift Concurrency · Modular Architecture
 </p>
 
 <p align="center">
-  <a href="mailto:olekjobios@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:alexengineerwork@proton.me">
+    <img src="https://img.shields.io/badge/Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://www.linkedin.com/in/oleksandrburin-work/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -34,7 +34,7 @@ Experienced in full-cycle product development, from requirements and architectur
 
 Beyond core iOS development, implemented real-time data processing, AI-powered features, and offline-first solutions. Experienced in release management, engineering automation, mentoring, and onboarding.
 
-Continuously exploring emerging Apple technologies and AI-assisted engineering practices.
+Continuously exploring emerging Apple technologies, AI-assisted development, and modern software engineering practices.
 
 ---
 
@@ -192,9 +192,10 @@ Continuously exploring emerging Apple technologies and AI-assisted engineering p
   <img src="https://img.shields.io/badge/App_Store_Connect-0D96F6?style=flat-square&logo=apple&logoColor=white" alt="App Store Connect"/>
   <img src="https://img.shields.io/badge/SPM-F05138?style=flat-square&logo=swift&logoColor=white" alt="SPM"/>
   <img src="https://img.shields.io/badge/CocoaPods-EE3322?style=flat-square&logo=cocoapods&logoColor=white" alt="CocoaPods"/>
-  <img src="https://img.shields.io/badge/SwiftLint-F05138?style=flat-square&logo=swift&logoColor=white" alt="SwiftLint"/>
+  <img src="https://img.shields.io/badge/SwiftLint-F05138?style=flat-square" alt="SwiftLint"/>
   <img src="https://img.shields.io/badge/Sourcery-555555?style=flat-square" alt="Sourcery"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby"/>
 </p>
 
@@ -214,7 +215,7 @@ Continuously exploring emerging Apple technologies and AI-assisted engineering p
 
 <p>
   <img src="https://img.shields.io/badge/Statsig-194B8C?style=flat-square" alt="Statsig"/>
-  <img src="https://img.shields.io/badge/Optimizely-0037FF?style=flat-square" alt="Optimizely"/>
+  <img src="https://img.shields.io/badge/Optimizely-0037FF?style=flat-square&logo=optimizely&logoColor=white" alt="Optimizely"/>
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase"/>
   <img src="https://img.shields.io/badge/Auth0-EB5424?style=flat-square&logo=auth0&logoColor=white" alt="Auth0"/>
   <img src="https://img.shields.io/badge/Adobe_Analytics-FF0000?style=flat-square" alt="Adobe Analytics"/>
@@ -232,6 +233,7 @@ Continuously exploring emerging Apple technologies and AI-assisted engineering p
 - Advanced SwiftUI & Performance Engineering
 - Real-time Data Processing
 - GraphQL Networking & Streaming
+- Server-driven UI
 - Offline-first Applications
 - AI-powered Product Features
 - AI-assisted Software Engineering
@@ -250,8 +252,11 @@ Bachelor's Degree in Computer Science
 ## 📫 Contact
 
 <p align="center">
+  <a href="mailto:alexengineerwork@proton.me">
+    <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"/>
+  </a>
   <a href="https://www.linkedin.com/in/oleksandrburin-work/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/Oleksandr00-B">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -259,7 +264,8 @@ Bachelor's Degree in Computer Science
   <a href="https://wa.me/34611806917">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
-  <a href="https://t.me/Oleksandr_B_Work">
-    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
-  </a>
+</p>
+
+<p align="center">
+  📧 <a href="mailto:alexengineerwork@proton.me">alexengineerwork@proton.me</a>
 </p>
